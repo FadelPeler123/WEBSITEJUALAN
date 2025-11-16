@@ -1,0 +1,99 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #fbff00;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+header {
+    background: #15ff00;
+    color: #000000;
+    padding: 20px 0;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.menu-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    padding: 20px;
+    gap: 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.menu-item {
+    background: rgb(129, 197, 20);
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.menu-item img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.menu-item h3 {
+    margin: 10px 0 5px;
+}
+
+.menu-item p {
+    margin: 0;
+    font-weight: bold;
+    color: #000000;
+}
+.contact { /* Selector CLASS harus menggunakan titik (.) */
+    width: 100%;
+    /* Menggunakan 100vh agar mengisi tinggi seluruh layar */
+    min-height: 100vh; 
+    
+    /* PROPERTI KUNCI UNTUK SENTRALISASI */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Menengahkan konten secara Vertikal */
+    align-items: center; /* Menengahkan konten secara Horizontal */
+    
+    background: #ffff00; /* Warna kuning terang */
+    text-align: center;
+    padding: 20px;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px; /* jarak antara ikon */
+    margin-top: 20px;
+}
+
+.contact-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contact-item img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.contact-item img:hover {
+    transform: scale(1.1);
+}
+
+.contact-item a {
+    margin-top: 10px;
+    font-size: 18px;
+    text-decoration: none;
+    color: blue;
+    font-weight: bold;
+}
